@@ -7,6 +7,7 @@ Here we've documented how to get a Raspberry PI (RPI, 3B+) up and running with a
     * https://turbofuture.com/computers/Color-Coded-Wire-inside-the-USB
     * http://pinouts.ru/PortableDevices/micro_usb_pinout.shtml
     * https://geekhack.org/index.php?topic=44924.0
+* There is further detail on the [base (Kobuki) power setup here](kobuki_power).
 
 # Installing the base
 
