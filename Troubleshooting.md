@@ -1,4 +1,3 @@
-## Debugging
 Below are some useful tools to debug the navigation stack and examples of what a correct set up looks like.
 
 `rosrun rqt_tf_tree rqt_tf_tree`
@@ -25,3 +24,16 @@ Below are some useful tools to debug the navigation stack and examples of what a
 `rostopic echo /move_base/local_costmap/costmap` The following should not return all 0s.
 
 `rosparam get /move_base` An example output can be found [here](https://github.com/icclab/icclab_turtlebot/blob/turtlebot2/param/param_move_base_output.txt)
+
+If rplidar on top of the bot change the robot model to:
+```
+* <origin xyz="0.1 0 0.420" rpy="0 0 1.57075"/>
+```
+
+Ensure that the lidar height is set correctliy in the urdf
+
+Ensure this height is within the obstacle range set in the cost_planner_common.yaml
+
+Keep AMCL topic as `scan` - changing it leads to issues with AMCL
+
+If you see `Timed out waiting for transform from base_footprint to map to become available before running costmap, tf error: canTransform: target_frame map does not exist..`. It’s likely something is missing in your robot model. In our case it was the missing rpLIDAR model.
