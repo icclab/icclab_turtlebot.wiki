@@ -41,15 +41,15 @@ Then the RPI hardware was customised with raspi-config
 
 As the RPI has limited memory we then disabled a set of running services that were not needed:
 
-* sudo systemctl disable magni-base.service 
-* sudo systemctl disable roscore.service 
-* sudo systemctl disable pifi.service 
-* sudo systemctl disable sshguard.service 
-* sudo systemctl disable nginx.service 
-* sudo systemctl disable triggerhappy.service 
-* sudo systemctl disable cups.socket 
-* sudo systemctl disable cups.service 
-* sudo systemctl disable cups-browsed.service
+* `sudo systemctl disable magni-base.service`
+* `sudo systemctl disable roscore.service`
+* `sudo systemctl disable pifi.service`
+* `sudo systemctl disable sshguard.service`
+* `sudo systemctl disable nginx.service`
+* `sudo systemctl disable triggerhappy.service`
+* `sudo systemctl disable cups.socket`
+* `sudo systemctl disable cups.service` 
+* `sudo systemctl disable cups-browsed.service`
 
 # Additional ROS Installs
 There were a set of additional ROS packages that needed to be installed:
