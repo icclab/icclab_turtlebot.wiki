@@ -1,5 +1,14 @@
 Here we've documented how to get a Raspberry PI (RPI, 3B+) up and running with a Turtlebot 2
 
+# Hardware
+We use the following components:
+
+* Kobuki base
+* MS Kinect
+* [Robopeak laser scanner](https://github.com/robopeak/rplidar_ros)
+* Raspberry Pi3, 3B+
+* Pi Camera
+
 # Powering RPI 3B+
 * Use a battery: this is how we currently do it.
   * Battery is 5000 mAh, 5V 2A. Connection to the RPI is via USB.
