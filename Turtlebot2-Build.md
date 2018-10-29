@@ -23,10 +23,10 @@ There are a number of images out there that already have ROS baked in. We decide
 
 We also tried images that did not have ROS installed.
 
-    * RPI: http://director.downloads.raspberrypi.org/raspbian/images/raspbian-2018-06-29/2018-06-27-raspbian-stretch.zip
-        * works but is not ubuntu. This makes it difficult to integrate with the ROS world which is largely ubuntu based.
-    * MATE: https://ubuntu-mate.org/raspberry-pi/ubuntu-mate-16.04.2-desktop-armhf-raspberry-pi.img.xz
-        * as downloaded not rpi3B+ compatible - update firmware required
+* RPI: http://director.downloads.raspberrypi.org/raspbian/images/raspbian-2018-06-29/2018-06-27-raspbian-stretch.zip
+  * works but is not ubuntu. This makes it difficult to integrate with the ROS world which is largely ubuntu based.
+* MATE: https://ubuntu-mate.org/raspberry-pi/ubuntu-mate-16.04.2-desktop-armhf-raspberry-pi.img.xz
+  * as downloaded not rpi3B+ compatible - update firmware required
 
 # Basic System Software Setup
 Once the image was installed the following commands were issued:
