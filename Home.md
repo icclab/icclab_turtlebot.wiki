@@ -12,9 +12,11 @@ This repository consists of a number of branches, depending on what you want to 
 
 
 # Branch: turtlebot2
-This branch contains all the files required for the bring up of the TurtleBot 2 and the navigation stack. Original files come from https://github.com/turtlebot/turtlebot and https://github.com/turtlebot/turtlebot_apps/tree/indigo/turtlebot_navigation
-
 If you need to understand how to setup your Turtlebot 2 as we have then [see the build](Turtlebot2-Build) instructions.
+
+Otherwise, this branch (turtlebot2) contains all the files required for the bring up of the TurtleBot 2 and the navigation stack. Original files come from https://github.com/turtlebot/turtlebot and https://github.com/turtlebot/turtlebot_apps/tree/indigo/turtlebot_navigation
+
+
 
 ## Bring up
 
