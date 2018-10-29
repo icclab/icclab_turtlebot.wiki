@@ -110,18 +110,3 @@ These are (safely?) ignored
 * [ERROR] [1539603767.458549610]: Kobuki : malformed sub-payload detected. [18][170][12 AA 55 4D 01 0F FC C4 00 00 00 7E 04 ]
 * [ERROR] [1539603803.859147488]: Kobuki : malformed sub-payload detected. [231][170][E7 AA 55 4D 01 0F 68 53 00 00 00 7E 04 FE 03 00 ]
 ```
-
-# Robot Troubleshooting
-
-If rplidar on top of the bot change the robot model to:
-```
-* <origin xyz="0.1 0 0.420" rpy="0 0 1.57075"/>
-```
-
-Ensure that the lidar height is set correctliy in the urdf
-
-Ensure this height is within the obstacle range set in the cost_planner_common.yaml
-
-Keep AMCL topic as `scan` - changing it leads to issues with AMCL
-
-If you see `Timed out waiting for transform from base_footprint to map to become available before running costmap, tf error: canTransform: target_frame map does not exist..`. It’s likely something is missing in your robot model. In our case it was the missing rpLIDAR model.
