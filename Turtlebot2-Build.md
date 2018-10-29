@@ -28,6 +28,7 @@ We also tried images that did not have ROS installed.
     * MATE: https://ubuntu-mate.org/raspberry-pi/ubuntu-mate-16.04.2-desktop-armhf-raspberry-pi.img.xz
         * as downloaded not rpi3B+ compatible - update firmware required
 
+# Basic System Software Setup
 Once the image was installed the following commands were issued:
     * run rpi-update
     * run apt-get update && apt-get -y upgrade
