@@ -3,6 +3,20 @@
 # Branch: turtlebot2
 This branch contains all the files required for the bring up of the TurtleBot 2 and the navigation stack. Original files come from https://github.com/turtlebot/turtlebot and https://github.com/turtlebot/turtlebot_apps/tree/indigo/turtlebot_navigation
 
+## Bring up
+
+If rplidar node is running:
+`roslaunch icclab_turtlebot minimal.launch`
+
+Otherwise:
+`roslaunch icclab_turtlebot minimal_with_rplidar.launch`
+
+AMCL with default parameters: 
+`roslaunch icclab_turtlebot amcl_demo.launch`
+
+AMCL with custom parameters:
+`roslaunch icclab_turtlebot amcl_icclab.launch`
+
 ## Description of files
 ### launch
 **3dsensor.launch** 
@@ -57,7 +71,7 @@ Contains the files that need to be copied over to the root file system to enable
 Below are some useful tools to debug the navigation stack and examples of what a correct set up looks like.
 
 `rosrun rqt_tf_tree rqt_tf_tree`
-![TF tree. ](https://github.com/icclab/icclab_turtlebot/blob/turtlebot2/images/RosTfTree_tb2.pdf)
+[TF tree](https://github.com/icclab/icclab_turtlebot/blob/turtlebot2/images/RosTfTree_tb2.pdf)
 
 `rosrun rqt_graph rqt_graph`
 ![Graph of all ROS nodes and topics.](https://github.com/icclab/icclab_turtlebot/blob/turtlebot2/images/rosgraph_tb2_amcl.jpg)
