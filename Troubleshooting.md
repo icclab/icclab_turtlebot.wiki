@@ -37,3 +37,14 @@ Ensure this height is within the obstacle range set in the cost_planner_common.y
 Keep AMCL topic as `scan` - changing it leads to issues with AMCL
 
 If you see `Timed out waiting for transform from base_footprint to map to become available before running costmap, tf error: canTransform: target_frame map does not exist..`. It’s likely something is missing in your robot model. In our case it was the missing rpLIDAR model.
+
+`libraspberrypi-dev` has same file that `libegl1-mesa-dev` (dependency of f*ing realsense camera!) wants to install What we did:
+```
+sudo dpkg --force-all -P libraspberrypi-dev # remove the troubling package, hopefully not breaking anything
+sudo apt-get -f install
+```
+
+Robot state publisher needs upgrade
+```
+sudo apt-get upgrade ros-kinetic-robot-state-publisher
+```
