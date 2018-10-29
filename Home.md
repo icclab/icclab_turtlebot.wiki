@@ -32,7 +32,14 @@ AMCL with default parameters:
 AMCL with custom parameters:
 `roslaunch icclab_turtlebot amcl_icclab.launch`
 
-## Description of files
+## Description Package Structure
+
+The package has the following root structure
+
+![Package Structure](images/dir_struct.png)
+
+Below are descriptions for each directory.
+
 ### launch
 **3dsensor.launch** 
 * starts up the 3d sensor
