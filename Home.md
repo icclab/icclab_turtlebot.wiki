@@ -2,8 +2,6 @@
 
 The repository has the base scripts for the different robots (Turtlebot 2 and 3) at ICCLab.
 
-__TOC__
-
 This repository consists of a number of branches, depending on what you want to do:
 
 * [`indigo`](https://github.com/icclab/icclab_turtlebot/tree/indigo): this contains packages that are targeted for the ROS [`indigo` release](https://wiki.ros.org/indigo)
