@@ -36,7 +36,7 @@ AMCL with custom parameters:
 
 The package has the following root structure
 
-![Package Structure](images/dir_struct.png)
+![Package Structure](https://github.com/icclab/icclab_turtlebot/raw/turtlebot2/images/dir_struct.png)
 
 Below are descriptions for each directory.
 
@@ -76,7 +76,7 @@ Documentation that describe the parameters in the navigation stack.
 * http://wiki.ros.org/base_local_planner 
 * http://wiki.ros.org/global_planner
 
-Most parameters were set based on this paper http://kaiyuzheng.me/documents/navguide.pdf
+Most parameters were set [based on this paper](http://kaiyuzheng.me/documents/navguide.pdf)
 
 Clearing and marking of obstacles on local costmap:
 * kinect camera can **both** mark and clear obstacles
