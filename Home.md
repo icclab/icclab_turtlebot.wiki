@@ -57,9 +57,9 @@ Documentation that describe the parameters in the navigation stack.
 Most parameters were set based on this paper http://kaiyuzheng.me/documents/navguide.pdf
 
 Clearing and marking of obstacles on local costmap:
-* kinect camera can both mark and clear obstacles
-* rplidar can only clear obstacles
-* bumper can only mark obstacles 
+* kinect camera can **both** mark and clear obstacles
+* rplidar can **only** clear obstacles
+* bumper can **only** mark obstacles 
 
 ### robots
 Contains the urdf files that gives the description of the robot. Custom made urdf file for current configuration is **turtlebot.urdf.xacro**.
