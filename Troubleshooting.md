@@ -1,4 +1,4 @@
-## Useful Tools/Commands
+## Useful Tools/Commands to Debug Nav Stack
 Below are some useful tools to debug the navigation stack and examples of what a correct set up looks like.
 
 `rosrun rqt_tf_tree rqt_tf_tree`
@@ -25,6 +25,12 @@ Below are some useful tools to debug the navigation stack and examples of what a
 `rostopic echo /move_base/local_costmap/costmap` The following should not return all 0s.
 
 `rosparam get /move_base` An example output can be found [here](https://github.com/icclab/icclab_turtlebot/blob/turtlebot2/param/param_move_base_output.txt)
+
+Other possible fixes:
+  + reboot Pi3
+  + `sudo apt-get update`
+  + `sudo apt-get upgrade`
+  + test amcl with default params `roslaunch icclab_turtlebot amcl_demo.launch`
 
 ## Configuration changes
 If rplidar on top of the bot change the robot model to:
