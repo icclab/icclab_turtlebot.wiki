@@ -1,3 +1,4 @@
+## Useful Tools/Commands
 Below are some useful tools to debug the navigation stack and examples of what a correct set up looks like.
 
 `rosrun rqt_tf_tree rqt_tf_tree`
@@ -25,6 +26,7 @@ Below are some useful tools to debug the navigation stack and examples of what a
 
 `rosparam get /move_base` An example output can be found [here](https://github.com/icclab/icclab_turtlebot/blob/turtlebot2/param/param_move_base_output.txt)
 
+## Configuration changes
 If rplidar on top of the bot change the robot model to:
 ```
 * <origin xyz="0.1 0 0.420" rpy="0 0 1.57075"/>
@@ -32,11 +34,10 @@ If rplidar on top of the bot change the robot model to:
 
 Ensure that the lidar height is set correctliy in the urdf
 
-Ensure this height is within the obstacle range set in the cost_planner_common.yaml
+Ensure this height is within the obstacle range set in the costmap_common_params.yaml
 
+## Tips
 Keep AMCL topic as `scan` - changing it leads to issues with AMCL
-
-If you see `Timed out waiting for transform from base_footprint to map to become available before running costmap, tf error: canTransform: target_frame map does not exist..`. It’s likely something is missing in your robot model. In our case it was the missing rpLIDAR model.
 
 `libraspberrypi-dev` has same file that `libegl1-mesa-dev` (dependency of f*ing realsense camera!) wants to install What we did:
 ```
@@ -48,3 +49,19 @@ Robot state publisher needs upgrade
 ```
 sudo apt-get upgrade ros-kinetic-robot-state-publisher
 ```
+
+## Common Errors/Warnings
+If you see `Timed out waiting for transform from base_footprint to map to become available before running costmap, tf error: canTransform: target_frame map does not exist..`. It’s likely something is missing in your robot model. In our case it was the missing rpLIDAR model.
+
+Things to try if you see
+`[ WARN] [1503985578.700748532]: Costmap2DROS transform timeout. Current time: 1503985578.7007, global_pose stamp: 1503985533.6728, tolerance: 0.5000`
+
+  + restart Pi3
+  + check frequency of tf topics `rostopic hz /tf` should be more than 30Hz
+  + set time sync between local machine and Pi3 
+```
+sudo apt-get install -y chrony ntpdate
+sudo ntpdate ntp.ubuntu.com
+```
+
+More ideas on how to troubleshoot this warning can be found [here](https://github.com/ROBOTIS-GIT/turtlebot3/issues/78).
