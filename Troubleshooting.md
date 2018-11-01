@@ -32,6 +32,12 @@ Other possible fixes:
   + `sudo apt-get upgrade`
   + test amcl with default params `roslaunch icclab_turtlebot amcl_demo.launch`
 
+## Other useful ROS tools
+
+Inspect sensor data:
+  1. `rosbag record TOPIC1 [TOPIC2 TOPIC3 ...]`
+  2. `rosrun rqt_bag rqt_bag $BAG_FILENAME.bag`
+
 ## Configuration changes
 If rplidar on top of the bot change the robot model to:
 ```
