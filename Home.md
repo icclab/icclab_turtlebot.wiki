@@ -23,4 +23,8 @@ See here for the [complete documentation on the Turtlebot 2 package](tb2_package
 TODO
 
 # Branch: summit_xls
-TODO
+
+* This currently only supports the simulated environment.
+* The robot is configured with 2 lidar sensors that publish to one topic `laser/scan`.
+  * The lidar scanners are Scanse.io ones but uses a Hokuyo UTM 30LX model.
+* To launch the simulation: `roslaunch icclab_turtlebot irlab_sim_summit_xls_complete.launch`.
