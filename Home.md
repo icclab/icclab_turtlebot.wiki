@@ -23,6 +23,7 @@ See here for the [complete documentation on the Turtlebot 2 package](tb2_package
 TODO
 
 # Branch: summit_xls
+This branch allows for simulated and in-the-real work with the Robotnik Summit XL Steel robot.
 
 ## Simulation
 * The robot is configured with 2 lidar sensors that publish to one topic `laser/scan`.
