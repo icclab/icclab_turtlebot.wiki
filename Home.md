@@ -24,7 +24,15 @@ TODO
 
 # Branch: summit_xls
 
-* This currently only supports the simulated environment.
+## Simulation
 * The robot is configured with 2 lidar sensors that publish to one topic `laser/scan`.
   * The lidar scanners are Scanse.io ones but uses a Hokuyo UTM 30LX model.
 * To launch the simulation: `roslaunch icclab_turtlebot irlab_sim_summit_xls_complete.launch`.
+
+## Real
+
+* To launch the base in the real: ` roslaunch icclab_turtlebot irlab_summit_xl_complete.launch`
+* This launch file assumes two Scanse LIDARs attached. These LIDARs have static udev rules to correspond to `/dev/front_lidar` and `/dev/rear_lidar`.
+  * To set the static names the following rules are set in the file `/etc/udev/rules.d/99-persistent-lidar-usb.rules`
+    * `SUBSYSTEM=="tty", ATTR{serial}=="DM00LKUX", SYMLINK="front_lidar", GROUP="dialout", MODE="0666", OWNER="summit"`
+    * `SUBSYSTEM=="tty", ATTR{serial}=="DO004TUJ", SYMLINK="rear_lidar", GROUP="dialout", MODE="0666", OWNER="summit"`
