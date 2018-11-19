@@ -33,7 +33,7 @@ This branch allows for simulated and in-the-real work with the Robotnik Summit X
 * The robot is configured with 2 lidar sensors that publish to one topic `laser/scan`.
 * To launch the simulation: `roslaunch icclab_turtlebot irlab_sim_summit_xls_complete.launch`.
 
-## Real
+## In-The-Real (ITR)
 
 * To launch the base in the real: `roslaunch icclab_turtlebot irlab_summit_xl_complete.launch`
 * This launch file assumes two [Scanse LIDARs](http://scanse.io) attached. These LIDARs have static udev rules to correspond to `/dev/front_lidar` and `/dev/rear_lidar`.
