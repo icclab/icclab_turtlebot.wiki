@@ -25,9 +25,12 @@ TODO
 # Branch: summit_xls
 This branch allows for simulated and in-the-real work with the Robotnik Summit XL Steel robot.
 
+## Model
+  * The lidar scanners are [Scanse.io](http://scanse.io) ones but uses a Hokuyo UTM 30LX model but using a Scanse mesh.
+  * Attached to the robotic base is a UR5 arm.
+
 ## Simulation
 * The robot is configured with 2 lidar sensors that publish to one topic `laser/scan`.
-  * The lidar scanners are Scanse.io ones but uses a Hokuyo UTM 30LX model.
 * To launch the simulation: `roslaunch icclab_turtlebot irlab_sim_summit_xls_complete.launch`.
 
 ## Real
