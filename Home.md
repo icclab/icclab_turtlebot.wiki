@@ -36,6 +36,9 @@ This branch allows for simulated and in-the-real work with the Robotnik Summit X
 ## In-The-Real (ITR)
 
 * To launch the base in the real: `roslaunch icclab_turtlebot irlab_summit_xl_complete.launch`
+  * To control the attached arm you will need to run this: `ROS_NAMESPACE=summit_xl roslaunch robotnik_ur5_moveit_config demo.launch`
+
+
 * This launch file assumes two [Scanse LIDARs](http://scanse.io) attached. These LIDARs have static udev rules to correspond to `/dev/front_lidar` and `/dev/rear_lidar`.
   * To set the static names the following rules are set in the file `/etc/udev/rules.d/99-persistent-lidar-usb.rules`(note `ATTRS{serial}` is physical device-specific):
     * `SUBSYSTEM=="tty", ATTRS{serial}=="DM00LKUX", SYMLINK="front_lidar", GROUP="dialout", MODE="0666", OWNER="summit"`
