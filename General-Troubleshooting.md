@@ -49,8 +49,6 @@ Ensure that the lidar height is set correctliy in the urdf
 Ensure this height is within the obstacle range set in the costmap_common_params.yaml
 
 ## Tips
-Keep AMCL topic as `scan` - changing it leads to issues with AMCL
-
 `libraspberrypi-dev` has same file that `libegl1-mesa-dev` (dependency of f*ing realsense camera!) wants to install What we did:
 ```
 sudo dpkg --force-all -P libraspberrypi-dev # remove the troubling package, hopefully not breaking anything
