@@ -9,7 +9,7 @@ Launch one of these launch files on the TurtleBot2
 `roslaunch icclab_turtlebot minimal_exploration.launch launch_gmapping:=true`
 + Exploration: `roslaunch icclab_turtlebot minimal_exploration.launch`
 
-### On remote machine
+### On local machine
 Launch rviz with proper config: `roslaunch icclab_turtlebot view_remote_turtlebot2_navigation.launch`
 
 ## Description Package Structure
