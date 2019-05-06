@@ -35,8 +35,9 @@ Other possible fixes:
 ## Other useful ROS tools
 
 Inspect sensor data:
-  1. `rosbag record TOPIC1 [TOPIC2 TOPIC3 ...]`
-  2. `rosrun rqt_bag rqt_bag $BAG_FILENAME.bag`
+  + `rosbag record TOPIC1 [TOPIC2 TOPIC3 ...]` http://wiki.ros.org/rosbag/Commandline#record
+  + `rosrun rqt_bag rqt_bag $BAG_FILENAME.bag` http://wiki.ros.org/rqt_bag
+  + `rqt_plot /$TOPIC` http://wiki.ros.org/rqt_plot 
 
 ## Configuration changes
 If rplidar on top of the bot change the robot model to:
