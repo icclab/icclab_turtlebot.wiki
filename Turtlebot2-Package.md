@@ -1,16 +1,16 @@
 ## Bring up
-
-If rplidar node is running:
+### On robot
+Launch one of these launch files on the TurtleBot2
++ minimal:
 `roslaunch icclab_turtlebot minimal.launch`
++ AMCL:
+`roslaunch icclab_turtlebot minimal_amcl.launch`
++ GMapping:
+`roslaunch icclab_turtlebot minimal_exploration.launch launch_gmapping:=true`
++ Exploration: `roslaunch icclab_turtlebot minimal_exploration.launch`
 
-Otherwise:
-`roslaunch icclab_turtlebot minimal_with_rplidar.launch`
-
-AMCL with default parameters: 
-`roslaunch icclab_turtlebot amcl_demo.launch`
-
-AMCL with custom parameters:
-`roslaunch icclab_turtlebot amcl_icclab.launch`
+### On remote machine
+Launch rviz with proper config: `roslaunch icclab_turtlebot view_remote_turtlebot2_navigation.launch`
 
 ## Description Package Structure
 
@@ -33,7 +33,8 @@ Below are descriptions for each directory.
 
 **amcl_icclab.launch**
 * uses custom navigation stack parameters in param directory of this repository
-* amcl observation sources: scan3d (published by camera), scan (published by rplidar), and bump (published by mobile base)
+* amcl observation sources: scan3d (published by kinect camera), scan (published by rplidar), and bump (published by mobile base)
+* **NOTE:** kinect and bumper often disabled to decrease computation running on Pi 3
 
 **filter.launch**
 * custom made filter aimed to remove nonexistent points in the LaserScan of the rplidar due to reflections 
@@ -58,7 +59,7 @@ Documentation that describe the parameters in the navigation stack.
 
 Most parameters were set [based on this paper](http://kaiyuzheng.me/documents/navguide.pdf)
 
-Clearing and marking of obstacles on local costmap:
+Clearing and marking of obstacles on costmap:
 * kinect camera can **both** mark and clear obstacles
 * rplidar can **only** clear obstacles
 * bumper can **only** mark obstacles 
