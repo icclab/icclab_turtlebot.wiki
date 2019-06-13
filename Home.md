@@ -27,3 +27,8 @@ See here for the [complete documentation on the Turtlebot 2 package](tb2_package
 
 # Branch: turtlebot3
 TODO
+
+# Networking
+Useful links:
+* https://wiki.archlinux.org/index.php/NetworkManager
+* https://askubuntu.com/questions/262491/connect-to-a-wpa2-enterprise-connection-via-cli-no-desktop
