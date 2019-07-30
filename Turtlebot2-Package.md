@@ -1,18 +1,4 @@
-## Bring up
-### On robot
-Launch one of these launch files on the TurtleBot2
-+ minimal:
-`roslaunch icclab_turtlebot minimal.launch`
-+ AMCL:
-`roslaunch icclab_turtlebot minimal_amcl.launch`
-+ GMapping:
-`roslaunch icclab_turtlebot minimal_exploration.launch launch_gmapping:=true`
-+ Exploration: `roslaunch icclab_turtlebot minimal_exploration.launch`
-
-### On local machine
-Launch rviz with proper config: `roslaunch icclab_turtlebot view_remote_turtlebot2_navigation.launch`
-
-## Description Package Structure
+# Description Package Structure
 
 The package has the following root structure
 
