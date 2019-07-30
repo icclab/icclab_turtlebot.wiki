@@ -18,6 +18,26 @@ This branch contains all the files required for the bring up of the TurtleBot 2 
 # Branch: turtlebot3
 TODO
 
+# Bringup
+## Robot
+Launch one of the launch files below on the robot.
+* amcl + map_server on robot
+  ````
+  roslaunch icclab_turtlebot minimal_amcl.launch launch_map_server:=true
+  ````
+* amcl + map_server not on robot (default setting)
+  ````
+  roslaunch icclab_turtlebot minimal_amcl.launch launch_map_server:=false
+  ````
+* slam with gmapping
+  ````
+  roslaunch icclab_turtlebot minimal_exploration.launch launch_gmapping:=true
+  ````
+## Local machine
+Launch rviz with correct rviz config (should be inside kinetic branch) on your local machine
+````
+rosrun rviz rviz -d ~/catkin_ws/src/icclab_turtlebot/rviz/navigation.rviz
+````
 # Networking
 Useful links:
 * https://wiki.archlinux.org/index.php/NetworkManager
