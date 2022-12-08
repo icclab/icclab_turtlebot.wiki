@@ -4,8 +4,8 @@ This repository is a ROS package for TurtleBots. Most of the launch files, scrip
 
 Below is the list of branches:
 * [`kinetic`](https://github.com/icclab/icclab_turtlebot/tree/kinetic): this branch is for your local machine (not the robot) to view turtlebot operation, and to test launch files/scripts in simulation with Gazebo.
-* [`turtlebot2`](https://github.com/icclab/icclab_turtlebot/tree/turtlebot2)
-* [`turtlebot3`](https://github.com/icclab/icclab_turtlebot/tree/turtlebot3)
+* [`turtlebot2`](https://github.com/icclab/icclab_turtlebot/tree/turtlebot2): this branch is what we run on the TB2
+* [`turtlebot3`](https://github.com/icclab/icclab_turtlebot/tree/turtlebot3): this is what we run on the TB3
 
 # Branch: turtlebot2
 The following wiki pages are related to TurtleBot2:
